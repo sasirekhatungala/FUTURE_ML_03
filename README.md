@@ -146,24 +146,6 @@ The model successfully:
 | Need help resetting my password | Password Reset |
 | Unable to access email account | Account Access |
 
----
-
-## 📁 Project Structure
-
-```text
-FUTURE_ML_02_Ticket_Classification_System/
-
-│
-├── Ticket_Classification_System.ipynb
-├── all_tickets_processed_improved_v3.csv
-├── README.md
-├── screenshots/
-│   ├── confusion_matrix.png
-│   ├── model_accuracy.png
-│   └── predictions.png
-```
-
----
 
 ## 🚀 Future Improvements
 
